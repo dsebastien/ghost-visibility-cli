@@ -1,0 +1,31 @@
+{
+  "name": "ghost-visibility-cli",
+  "version": "1.0.0",
+  "description": "CLI tool to manage Ghost post visibility",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "keywords": [
+    "ghost",
+    "cli",
+    "visibility",
+    "posts"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@tryghost/admin-api": "^1.13.14",
+    "@inquirer/prompts": "^7.2.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "prettier": "^3.4.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
